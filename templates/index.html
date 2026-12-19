@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Handwritten Digit Prediction</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
+
+    </head>
+    <body>
+        <div class="container">
+            <h1>Handwritten Digit Prediction</h1>
+
+            <p class="subtitle">
+                Draw any one digit from 0 to 9 and let AI recognize it.
+            </p>
+
+            <div class="drawing-area">
+                <canvas id="canvas" width="280" height="280"></canvas>
+
+                <div class="buttons">
+                    <button id="clearBtn" class="clear-btn">Clear</button>
+                    <button id="predictBtn" class="predict-btn">Predict</button>
+
+                </div>
+            </div>
+
+
+            <div class="result-box">
+                <h2>Prediction Result</h2>
+
+                <div id="result">?</div>
+
+                <p id="confidence">
+                    Draw a digit and click Predict.
+                </p>
+            </div>
+
+        </div>
+        <script src="{{ url_for('static', filename='script.js')}}"></script>
+    </body>
+</html>

@@ -1,0 +1,117 @@
+/* Remove default spacing from all elements */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Design the complete webpage */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #eaf2ff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 600px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* Main heading */
+h1 {
+    color:#1e293b;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* Drawing canvas */
+canvas {
+    width: 280px;
+    height: 280px;
+    background-color: black;
+    border: 2px solid #334155;
+    border-radius: 8px;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+/* Button section */
+.buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Common button design */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    color:white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Clear button */
+.clear-btn {
+    background-color: #64748b;
+}
+
+/* Predict button */
+.predict-btn {
+    background-color: #2563eb;
+}
+
+ /* Button hover effect */
+ button:hover {
+    opacity: 0.8;
+}
+
+/* Prediction result section */
+.result-box{
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #f1f5f9;
+    border-radius: 10px;
+}
+
+/* Predicted digit */
+#result {
+    font-size: 60px;
+    font-weight: bold;
+    color: #2563eb;
+    margin: 10px;
+}
+
+/* Confidence text */
+#confidence {
+    color: #475569;
+}
+
+/* Mobile responsive design */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 10px;
+    }
+
+    canvas {
+        width: 250px;
+        height: 250px;
+    }
+}
